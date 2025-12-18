@@ -1,0 +1,14 @@
+{
+    "Rajesh": [
+        {
+            "address": "123 MG Road",
+            "phone": "9876543210",
+            "email": "rajesh@example.com"
+        },
+        {
+            "address": "456 MG Road",
+            "phone": "9876543211",
+            "email": "rajesh.friend@example.com"
+        }
+    ]
+}

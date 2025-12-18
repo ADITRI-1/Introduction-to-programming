@@ -1,0 +1,62 @@
+Students who entered:
+Ankita Mahato
+Anuj Yadav
+Ayush Srivastava
+Bharat Goyal
+Bhavya Jain
+Karan Baboota
+Kartik Gupta
+Khushdev Pandit
+Manas
+Manav Saini
+Mohammed Kaif
+Param Shah
+Rishabh Oberoi
+Rishika Jain
+Rohan Dhar
+Sahil Goyal
+Shashank Dargar
+Shraman Jain
+Smiti Singhal
+Snehal
+Sumit Kumar
+Surbhi Goyal
+Sushil Kumar
+Swaib Ilias Mazumder
+Swatantra kumar nigam
+Swati Jha
+Thakkar Divyakumar Rameshbhai
+Thanmayee Matha
+Vamshi Krishna Vannekala
+Yuvraj Singh
+
+Students who exited:
+Ankita Mahato
+Anuj Yadav
+Ayush Srivastava
+Bharat Goyal
+Bhavya Jain
+Karan Baboota
+Kartik Gupta
+Khushdev Pandit
+Manas
+Manav Saini
+Mohammed Kaif
+Param Shah
+Rishika Jain
+Rohan Dhar
+Sahil Goyal
+Shambhavi Sharma
+Shashank Dargar
+Shraman Jain
+Smiti Singhal
+Snehal
+Sumit Kumar
+Surbhi Goyal
+Sushil Kumar
+Swaib Ilias Mazumder
+Swatantra kumar nigam
+Thakkar Divyakumar Rameshbhai
+Thanmayee Matha
+Vamshi Krishna Vannekala
+Yuvraj Singh

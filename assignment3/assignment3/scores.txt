@@ -1,0 +1,30 @@
+FILE1.txt
+score: 10.67
+Top words: is, the, writing, assignment, this
+Random: demonstrate, system, word, on, factors
+
+FILE2.txt
+score: 10.68
+Top words: writing, this, to, the, on
+Random: important, how, based, thoroughly, quality
+
+FILE3.txt
+score: 10.27
+Top words: the, of, writing, in, this
+Random: explore, will, the, a, develop
+
+FILE4.txt
+score: 10.67
+Top words: is, writing, this, different, be
+Random: crucial, sample, a, different, this
+
+FILE5.txt
+score: 10.68
+Top words: writing, a, of, assignments, are
+Random: use, particular, effective, to, of
+
+FILE6.txt
+score: 10.61
+Top words: is, the, it, will, about
+Random: factors, will, about, this, evaluation
+

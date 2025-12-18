@@ -1,0 +1,47 @@
+Aarav:
+Vivaan, 1
+Aditya, 0
+Dev, 1
+Nisha, 0
+
+Vivaan:
+Aarav, 1
+Aditya, 1
+Dev, 0
+Nisha, 1
+
+Aditya:
+Aarav, 0
+Vivaan, 1
+Dev, 1
+Nisha, 1
+
+Dev:
+Aarav, 1
+Vivaan, 0
+Aditya, 1
+Nisha, 0
+
+Nisha:
+Aarav, 1
+Vivaan, 1
+Aditya, 0
+Dev, 1
+
+Kavya:
+Sahil, 1
+Ananya, 0
+Rohit, 1
+Tanvi, 0
+
+Sahil:
+Kavya, 1
+Ananya, 1
+Rohit, 0
+Tanvi, 1
+
+Ananya:
+Kavya, 0
+Sahil, 1
+Rohit, 1
+Tanvi
